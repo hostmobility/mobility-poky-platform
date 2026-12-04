@@ -19,7 +19,7 @@
   <remote name="hmssh"        fetch="ssh://git@github.com/hostmobility/"/>
 
   <!-- Core Yocto/OE -->
-  <project name="poky"                        remote="yocto"          path="sources/poky"                       revision="104772c5fd0653290cbb5e4b77813343957939cc" upstream="scarthgap"/>
+  <project name="poky"                        remote="yocto"          path="sources/poky"                       revision="0096c7084e2bcfb9f136e827a7fe94920744ac6a" upstream="scarthgap"/>
   <project name="meta-openembedded"           remote="oe"             path="sources/meta-openembedded"          revision="0f00f8b9a21950640da8c5707343e5540133f86e" upstream="scarthgap"/>
   <!-- Toolchain alternatives -->
   <project name="meta-clang"                  remote="clang"          path="sources/meta-clang"                 revision="8c77b427408db01b8de4c04bd3d247c13c154f92" upstream="scarthgap"/>
